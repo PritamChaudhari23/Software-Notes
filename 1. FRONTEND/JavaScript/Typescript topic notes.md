@@ -12,3 +12,34 @@
 - Current version: v5.9 (Dec 2025)
 
 ---
+
+Topics list:
+
+1. Compilation process
+2. Type inference, annotation, assertion
+3. any, unknown, never
+4. type vs interface
+5. union and intersection
+6. Type narrowing and guards
+7. Built in utilities
+8. Generics
+
+---
+
+COMPILER & COMPILATION PROCESS:
+
+Compilation process: .ts file => .js file
+
+Typescript compiler:
+
+---
+
+- Type inference - Typescript understands data type automatically.
+- Type annotation - we specify the data type explicitly
+- Type assertion -
+
+---
+
+**QUESTIONS:**
+
+1. How will you migrate a project from javascript to typescript?

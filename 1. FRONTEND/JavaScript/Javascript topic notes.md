@@ -20,6 +20,7 @@ Topics list:
 - Data types: 1. Primitive, 2. Non primitive
 - Strict type checking: === (data type & value), Equality checking: == (only value)
 - Type coercion - Converting data types from one to other form. String, Numeric, Boolean, Object to primitive coercion. Implicit coercion & Explicit coercion/Type casting
+- Type casting - Explicit coercion
 
 ---
 
