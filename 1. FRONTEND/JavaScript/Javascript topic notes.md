@@ -9,8 +9,9 @@ Topics list:
 7. Closure
 8. Promises, async/await
 9. Event loop
-10. Debounce
-11. Throttling
+10. Collections
+11. Debounce
+12. Throttling
 
 ---
 

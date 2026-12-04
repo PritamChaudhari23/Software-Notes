@@ -17,12 +17,14 @@ Topics list:
 
 1. Compilation process
 2. Type inference, annotation, assertion
-3. any, unknown, never
-4. type vs interface
-5. union and intersection
-6. Type narrowing and guards
-7. Built in utilities
-8. Generics
+3. Arrays, tuples, functions
+4. any, unknown, never
+5. type vs interface
+6. union and intersection
+7. Type narrowing and guards
+8. Built in utilities
+9. Generics
+10. Access modifiers - public, private, protected
 
 ---
 
@@ -43,3 +45,5 @@ Typescript compiler:
 **QUESTIONS:**
 
 1. How will you migrate a project from javascript to typescript?
+2. How to setup react with typescript?
+3. How to setup node with typescript?
