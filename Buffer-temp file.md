@@ -1,8 +1,17 @@
+1. HTML, CSS (Only 5 CSS questions) - Grid layout, flexbox, positioning, responsive, nested selectors
+2. AWS - Only 5 scenario-based questions - 3 tier architecture, serverless architecture, Cognito authentication,
+
+---
+
 Infrastructure As A Code - Use YAML file - Dockerfile, Kubernetes, Cloud formation, Elastic beanstalk
 
 Access locally running project in vs code through internet via port forwarding. Copy port of project in ports tab.
 
 VM - Hostname - eg: **`bdc-r9-di-207`** - along with IP, used to identify and address within network or cloud management console
+
+We can run multiple commands at once in terminal with ; separated. Eg: hardstop.sh; run.sh; startIdentity.sh; startFGServer.sh will run all 4 at once
+
+Use tab for autocomplete of command
 
 ---
 
