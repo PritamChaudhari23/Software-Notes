@@ -1,5 +1,18 @@
+LONG TERM INVESTMENT:
+
+Path 01: Java + Spring boot + Oracle, Postgre
+
+Path 02: Python + Django + Oracle, Postgre
+
+---
+
 1. HTML, CSS (Only 5 CSS questions) - Grid layout, flexbox, positioning, responsive, nested selectors
-2. AWS - Only 5 scenario-based questions - 3 tier architecture, serverless architecture, Cognito authentication,
+2. AWS - Only 5 scenario-based questions - 3 tier architecture, serverless architecture, Cognito authentication
+   1. How will you design and implement 3 tier architecture in AWS?
+   2. How will you design and implement a serverless application in AWS?
+   3. How will you handle storage and processing of large files in AWS?
+   4. How will you design and implement AuthN & AuthZ using AWS?
+   5. How will you monitor and troubleshoot applications in AWS?
 
 ---
 
