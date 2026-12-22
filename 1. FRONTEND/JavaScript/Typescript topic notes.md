@@ -15,7 +15,7 @@
 
 Topics list:
 
-1. Compilation process
+1. Setup, compilation process, config file
 2. Type inference, annotation, assertion
 3. Arrays, tuples, functions
 4. any, unknown, never
@@ -47,3 +47,5 @@ Typescript compiler:
 1. How will you migrate a project from javascript to typescript?
 2. How to setup react with typescript?
 3. How to setup node with typescript?
+
+Declaration merging vs intersection
