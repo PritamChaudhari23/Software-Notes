@@ -138,3 +138,10 @@ loginPage.jsx => login.page.jsx
 loginStyle.css => login.styles.css
 
 ---
+
+FOLDER STRUCTURE:
+
+1. Layer wise - Services, Controllers, Repositories, Routes, Models OR
+2. Feature wise - Orders, Payments, Users etc.
+
+---
