@@ -19,4 +19,15 @@
 
 **Node:**
 
-1. How is swagger documentation generated for node API?
+1. Explain microservices and how queues fit in the microservice system?
+
+---
+
+BACKEND - NEW IDEAS:
+
+- [ ] Adding swagger documentation for node apis
+- [ ] Combine invoice and node concurrent, turn into banking?
+- [ ] Node API logging, performance, security
+- [ ] Node API fetch data from multiple collections using joins
+
+---

@@ -27,7 +27,7 @@ Topics list:
 
 **REFERENCES**:
 
-- In C or C++, pointers are used to show memory location of data. But in JavaScript, we cannot see the exact memory location of objects, arrays or primitives. This is because JavScript is a high level programming language and memory management is abstracted away from user.
+- In C or C++, pointers are used to show memory location of data. But in JavaScript, we cannot see the exact memory address of objects, arrays or primitives. This is because JavaScript is a high level programming language and memory management is abstracted away from user.
 - When we use = sign, we basically give a new name for array or object.
 
 Example:
@@ -78,7 +78,7 @@ console.log(y); // 20
 
 - this is a keyword which gives reference to the object which is currently used in the function's execution context.
 - It depends on how the function is called not just where its defined.
-- call, bind and apply are use to set the value of this.
+- call, bind and apply are use to set the value of this. They are applied on a function.
 
 **call:**
 
@@ -417,9 +417,7 @@ throttledSubmit();
 **MISCELLENEOUS:**
 
 - A function which accepts another function as an argument or returns another function is called a **higher order function**. The function passed as argument is called **callback function**. The function returned by a higher-order function is simply called the **returned function.**
-- ARRAY INTERSECTION: let intersection = arr1.filter(x => arr2.includes(x));
-- ARRAY DIFFERENCE: let difference = arr1.filter(x => !arr2.includes(x));
 - Null check: ?. - checks that something should not be null or undefined. used to fix error - cannot read property of undefined or use an empty array with OR condition (SomedatainArray || [])
-- ...args - array of aruguments - rest operator - when it's not known beforehand how many props would be there. In react it's ...props - object of props when number of props is not known
+- ...args - array of arguments - rest operator - when it's not known beforehand how many props would be there. In react it's ...props - object of props when number of props is not known
 
 ---

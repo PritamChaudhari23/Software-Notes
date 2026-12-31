@@ -26,6 +26,12 @@ Topics list:
 9. Generics
 10. Access modifiers - public, private, protected
 
+React with TypeScript:
+
+1. Prop types
+2. Element types
+3. Event types
+
 ---
 
 COMPILER & COMPILATION PROCESS:
@@ -33,6 +39,10 @@ COMPILER & COMPILATION PROCESS:
 Compilation process: .ts file => .js file
 
 Typescript compiler:
+
+- All the type checking happens strictly at compile time, and it does not perform any runtime validation.
+- Typescript works only during development and build process.
+- During compilation from Typescript into Javascript, it performs type erasure which removes all the data type declarations.
 
 ---
 
